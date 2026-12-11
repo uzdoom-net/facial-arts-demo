@@ -151,6 +151,15 @@ footer .demo{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color
 @media(min-width:820px){.sticky-cta{display:none}footer{padding-bottom:44px}}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
+
+/* photos */
+.hero{background-image:linear-gradient(180deg,rgba(253,250,245,.90),rgba(253,250,245,.80) 55%,rgba(253,250,245,.93)),url('https://images.pexels.com/photos/29370690/pexels-photo-29370690.jpeg?auto=compress&cs=tinysrgb&w=1600');background-size:cover;background-position:center 20%}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.portrait::before{z-index:1}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile::before{z-index:1}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(70,40,38,.62));z-index:1}
+.tile .lbl{z-index:2}
 </style>
 </head>
 <body>
@@ -191,12 +200,7 @@ footer .demo{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color
 
 <section id="about">
   <div class="wrap about-grid">
-    <div class="portrait reveal">
-      <div class="mono">
-        <div class="initials">MB</div>
-        <div class="role">Marium Bashir · Makeup Artist</div>
-      </div>
-    </div>
+    <div class="portrait reveal"><img class="tile-img" src="https://images.pexels.com/photos/32427370/pexels-photo-32427370.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Makeup artist applying makeup to a bride" loading="lazy"></div>
     <div class="about-copy reveal">
       <p class="eyebrow">Meet Your Artist</p>
       <h2>Beauty that still<br>looks like <em style="color:var(--rose)">you</em></h2>
@@ -247,12 +251,12 @@ footer .demo{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color
       <p>A glimpse of the looks Facial Arts brides are loved for. See the full portfolio on Instagram.</p>
     </div>
     <div class="gal-grid">
-      <div class="tile t1 reveal"><div class="lbl"><small>Soft &amp; Luminous</small><div>Nikah</div></div></div>
-      <div class="tile t2 reveal"><div class="lbl"><small>Radiant Finish</small><div>Walima</div></div></div>
-      <div class="tile t3 reveal"><div class="lbl"><small>Graceful &amp; Covered</small><div>Hijabi Bride</div></div></div>
-      <div class="tile t4 reveal"><div class="lbl"><small>Evening Drama</small><div>Reception</div></div></div>
-      <div class="tile t5 reveal"><div class="lbl"><small>Cohesive Glam</small><div>Bridal Party</div></div></div>
-      <div class="tile t6 reveal"><div class="lbl"><small>Timeless</small><div>Soft Glam</div></div></div>
+      <div class="tile t1 reveal"><img class="tile-img" src="https://images.pexels.com/photos/33023960/pexels-photo-33023960.jpeg?auto=compress&cs=tinysrgb&w=900" alt="South Asian bride in traditional bridal attire and jewellery" loading="lazy"><div class="lbl"><small>Soft &amp; Luminous</small><div>Nikah</div></div></div>
+      <div class="tile t2 reveal"><img class="tile-img" src="https://images.pexels.com/photos/12099729/pexels-photo-12099729.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Bride in white bridal outfit with gold jewellery" loading="lazy"><div class="lbl"><small>Radiant Finish</small><div>Walima</div></div></div>
+      <div class="tile t3 reveal"><img class="tile-img" src="https://images.pexels.com/photos/11439330/pexels-photo-11439330.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Muslim bride in white gown and hijab" loading="lazy"><div class="lbl"><small>Graceful &amp; Covered</small><div>Hijabi Bride</div></div></div>
+      <div class="tile t4 reveal"><img class="tile-img" src="https://images.pexels.com/photos/13884300/pexels-photo-13884300.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Smiling bride holding pink and white bouquet" loading="lazy"><div class="lbl"><small>Evening Drama</small><div>Reception</div></div></div>
+      <div class="tile t5 reveal"><img class="tile-img" src="https://images.pexels.com/photos/6500538/pexels-photo-6500538.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Bride with her bridesmaids holding bouquets" loading="lazy"><div class="lbl"><small>Cohesive Glam</small><div>Bridal Party</div></div></div>
+      <div class="tile t6 reveal"><img class="tile-img" src="https://images.pexels.com/photos/20369984/pexels-photo-20369984.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Beautician applying makeup to a bride" loading="lazy"><div class="lbl"><small>Timeless</small><div>Soft Glam</div></div></div>
     </div>
     <p class="gal-note">Full portfolio &amp; recent brides — <a href="https://www.instagram.com/facialartsmakeup" target="_blank" rel="noopener">@facialartsmakeup on Instagram</a></p>
   </div>
